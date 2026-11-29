@@ -9,7 +9,7 @@ Tags: [[Load Balancing]] [[System Design Interview]] [[Algorithms]]
 Instead of sending traffic evenly in a round-robin order, **Least Connections sends each new request to the server that currently has the fewest active connections**.
 The assumption is simple and usually true:
 > Fewer active connections = more available capacity right now.
-
+ 
 ### Why it’s useful
 Not all requests take the same amount of time.
 - Some finish in milliseconds
