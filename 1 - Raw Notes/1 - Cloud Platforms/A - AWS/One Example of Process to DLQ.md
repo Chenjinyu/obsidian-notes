@@ -1,8 +1,11 @@
 takeaways:
 1. exponential retry strategy
-2. flush to wait all messages have been delivered and executed the callback. if succ, delivery list is added None.
+2. dlq_produer.flush() to **wait** all messages have been delivered and executed the callback. if succ, delivery list is added None.
+	1. need to check the callback result, to **make sure** if all the messages have been delivered successfully.
 3. consumer.commit() returns the list of TopicPartition, which include topic, partition, offset and error.
-4. 
+4. the try...except...else pattern and for loop ...else patterh
+	1. try...except...else, the else will be executed when the except does not catch error.
+	2. for loop ...else, the else will be executed when the for loop has been completed but no break return.
 ```python
 import logging
 import time
@@ -78,11 +81,12 @@ def process_with_dlq(consumer, dlq_producer, msg, handle):
             if attempt < 3:
                 time.sleep(2 ** attempt)  # 1, 2, then 4 seconds
 
-        else:
+        else: # the else is the except's else, either catch in expction or break in the else
             # Processing succeeded. Leave the retry loop.
             break
 
     else:
+		# if for loop finished execution, but does not return break, then execute else condition.    
         # Python's for/else executes only if the loop had no break:
         # all four processing attempts failed.
         publish_to_dlq(dlq_producer, msg, last_error)
