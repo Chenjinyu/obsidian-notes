@@ -158,14 +158,16 @@ flowchart TD
     G --> H["Send to leader broker"]
     H --> I["Append, replicate, acknowledge"]
 ```
-
-**A key chooses a partition, not a broker.** The broker hosting its leader may change without the key changing. Identical serialized keys normally map to the same partition with the same partitioner and partition count. Increasing the count can remap keys; old records stay where they were. Plan an ordering-aware migration if continuity across that change matters.
-
-**No key does not universally mean round-robin.** The Java producer documents sticky behavior by default. Other clients have their own choices. The Python examples explicitly select `murmur2_random`; non-null keys use Java-compatible Murmur2 hashing, while null keys use that client's keyless behavior. Do not use Python's built-in `hash()` as a cross-process partitioning contract. [S6][S7]
+The partitioning logic lives inside the **producer's built-in partitioner** (not the broker). Depending on what arguments you pass to `producer.send()`, it picks the target partition in one of three ways:
+- **No key provided (Default):** If you just call `producer.send('my-topic', b'raw_bytes')` without a `key` or `partition`, the producer uses a **sticky/round-robin partitioner**. It batches messages and distributes them evenly across all available partitions for load balancing.
+- **Key provided (Hashed partitioning):** If you pass a `key`—like `producer.send('keyed-topic', key=b'foo', value=b'bar')` from the docs—the producer hashes the key (`hash(key) % num_partitions`). Every message with the exact same key is guaranteed to land in the **same partition** (preserving order for that key), while different keys spread across different partitions.
+- **Explicit partition provided (Optional override):** You _can_ pass `partition=0` manually in `producer.send(..., partition=0)` if you want total control, though most applications let keys or default batching handle it.
 
 ## 4. Workflow: consumption, offsets, and rebalancing
 
 In an ordinary(普通的) consumer group, one partition has at most one assigned consumer at a time. One consumer can own several partitions. Separate groups maintain independent progress. This assignment rule does **not** guarantee that application side effects happen exactly once. A stale(陈旧) handler can also continue external work after losing ownership unless the application stops or fences it. [S4]
+
+
 
 Illustrative assignments for six partitions:
 

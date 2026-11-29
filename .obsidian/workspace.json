@@ -85,7 +85,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1 - Raw Notes/6 - Interview Notes/Algorithms In System Design/Load Balancing Algorithm - Least Connection.md",
+                "file": "1 - Raw Notes/1 - Cloud Platforms/A - AWS/AWS Kafka.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -100,7 +100,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Load Balancing Algorithm - Least Connection"
+              "title": "AWS Kafka"
             }
           }
         ],
@@ -138,7 +138,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "round robin",
+                "query": "kafka",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -180,7 +180,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "1 - Raw Notes/6 - Interview Notes/Algorithms In System Design/Load Balancing Algorithm - Least Connection.md",
+                "file": "1 - Raw Notes/1 - Cloud Platforms/A - AWS/AWS Kafka.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -199,7 +199,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "1 - Raw Notes/6 - Interview Notes/Algorithms In System Design/Load Balancing Algorithm - Least Connection.md",
+                "file": "1 - Raw Notes/1 - Cloud Platforms/A - AWS/AWS Kafka.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -228,7 +228,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "1 - Raw Notes/6 - Interview Notes/Algorithms In System Design/Load Balancing Algorithm - Least Connection.md",
+                "file": "1 - Raw Notes/1 - Cloud Platforms/A - AWS/AWS Kafka.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -243,7 +243,7 @@
             "state": {
               "type": "footnotes",
               "state": {
-                "file": "1 - Raw Notes/6 - Interview Notes/Algorithms In System Design/Load Balancing Algorithm - Least Connection.md"
+                "file": "1 - Raw Notes/1 - Cloud Platforms/A - AWS/AWS Kafka.md"
               },
               "icon": "lucide-file-signature",
               "title": "Footnotes"
@@ -299,8 +299,10 @@
       "3d-graph-new:Global 3D Graph": false
     }
   },
-  "active": "8208531352a3e0aa",
+  "active": "1a71e9f0de9191ea",
   "lastOpenFiles": [
+    "1 - Raw Notes/6 - Interview Notes/3 - System Design Interviews (Exponent)/Exponent Doc/1 - 5 Steps for System Design Interview.md",
+    "1 - Raw Notes/6 - Interview Notes/Algorithms In System Design/Load Balancing Algorithm - Least Connection.md",
     "1 - Raw Notes/12 - US Jobs Report/weekly/2026-11-28.md",
     "1 - Raw Notes/11 - Canada Jobs Report/weekly/2026-11-28.md",
     "1 - Raw Notes/12 - US Jobs Report/weekly/2026-11-21.md",
@@ -336,8 +338,6 @@
     "1 - Raw Notes/12 - US Jobs Report/weekly/2026-11-11.md",
     "1 - Raw Notes/6 - Interview Notes/2 - Coding Interviews/Coding/Python Trick.md",
     "1 - Raw Notes/12 - US Jobs Report/weekly/2026-11-07.md",
-    "1 - Raw Notes/11 - Canada Jobs Report/weekly/2026-11-07.md",
-    "1 - Raw Notes/6 - Interview Notes/2 - Coding Interviews/Coding/Data Structure and Algorithms/5 - Trees and Graphs/Graphs/Graphs - Depth and Breath First Traversal.md",
     "1 - Raw Notes/6 - Interview Notes/3 - System Design Interviews (Exponent)/0 - Low-Level System Design Interview(LLD)/assets/Example 2 - Design Connect Four Game/file-20261104021733912.png",
     "1 - Raw Notes/6 - Interview Notes/3 - System Design Interviews (Exponent)/0 - Low-Level System Design Interview(LLD)/assets/Example 2 - Design Connect Four Game",
     "1 - Raw Notes/6 - Interview Notes/3 - System Design Interviews (Exponent)/0 - Low-Level System Design Interview(LLD)/assets",
