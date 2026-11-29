@@ -1,9 +1,10 @@
 takeaways:
 1. exponential retry strategy
-2. dlq_produer.flush() to **wait** all messages have been delivered and executed the callback. if succ, delivery list is added None.
+2. if retry failed, then push to dlq topic.
+3. dlq_produer.flush() to **wait** all messages have been delivered and executed the callback. if succ, delivery list is added None.
 	1. need to check the callback result, to **make sure** if all the messages have been delivered successfully.
-3. consumer.commit() returns the list of TopicPartition, which include topic, partition, offset and error.
-4. the try...except...else pattern and for loop ...else patterh
+4. consumer.commit() returns the list of TopicPartition, which include topic, partition, offset and error.
+5. the try...except...else pattern and for loop ...else patterh
 	1. try...except...else, the else will be executed when the except does not catch error.
 	2. for loop ...else, the else will be executed when the for loop has been completed but no break return.
 ```python
