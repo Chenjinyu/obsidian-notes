@@ -230,8 +230,8 @@
               "state": {
                 "file": "1 - Raw Notes/1 - Cloud Platforms/A - AWS/AWS Kafka.md",
                 "followCursor": false,
-                "showSearch": false,
-                "searchQuery": ""
+                "showSearch": true,
+                "searchQuery": "po"
               },
               "icon": "lucide-list",
               "title": "Outline"
@@ -260,7 +260,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 3
       },
       {
         "id": "5660c549cda35e24",
@@ -281,7 +281,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 311.67724609375
+    "width": 362.563720703125
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -299,7 +299,7 @@
       "3d-graph-new:Global 3D Graph": false
     }
   },
-  "active": "1a71e9f0de9191ea",
+  "active": "5bfbb0f778de516f",
   "lastOpenFiles": [
     "1 - Raw Notes/6 - Interview Notes/3 - System Design Interviews (Exponent)/Exponent Doc/1 - 5 Steps for System Design Interview.md",
     "1 - Raw Notes/6 - Interview Notes/Algorithms In System Design/Load Balancing Algorithm - Least Connection.md",

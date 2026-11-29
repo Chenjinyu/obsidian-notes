@@ -167,7 +167,10 @@ The partitioning logic lives inside the **producer's built-in partitioner** (not
 
 In an ordinary(普通的) consumer group, one partition has at most one assigned consumer at a time. One consumer can own several partitions. Separate groups maintain independent progress. This assignment rule does **not** guarantee that application side effects happen exactly once. A stale(陈旧) handler can also continue external work after losing ownership unless the application stops or fences it. [S4]
 
-
+**one consumer can own multiple partitions at the same time.** In fact, that is the normal behavior whenever a topic has more partitions than there are active consumers in the consumer group.
+The **partition-to-consumer relationship** works in two directions:
+- **One consumer → Many partitions (Allowed):** A single consumer instance can be assigned anywhere from 0 up to all partitions of a topic. When you iterate over `for message in consumer:`, the client fetches batches across all partitions assigned to it.
+- **One partition → Many consumers in the _same_ group (Not Allowed):** Within a single `group_id`, each partition is owned by **at most one** consumer at any given moment so messages aren't processed twice by the same group.
 
 Illustrative assignments for six partitions:
 
@@ -553,7 +556,8 @@ consumer.subscribe(["orders"])
 try:
     while True:
         # Drive consumption and group events; None can mean no record is ready.
-        message = consumer.poll(1)
+        # kafka(kafka-python, the pure-python client implement iterator protocol, does not need explicitly to use poll())
+        message = consumer.poll(1) # poll only one message each time, the 1 is timeout to max secs to block waiitng for one message. if want 10 msg,must use consumer.poll(num_message=10, timeout=1)
         if message is None:
             continue
         if message.error():
