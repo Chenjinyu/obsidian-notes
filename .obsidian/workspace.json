@@ -85,6 +85,30 @@
             "state": {
               "type": "markdown",
               "state": {
+                "file": "1 - Raw Notes/1 - Cloud Platforms/A - AWS/AWS Kafka Streams.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "AWS Kafka Streams"
+            }
+          },
+          {
+            "id": "86fa1512f5652e58",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
                 "file": "1 - Raw Notes/1 - Cloud Platforms/A - AWS/AWS Kafka.md",
                 "mode": "source",
                 "source": false,
@@ -104,7 +128,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -231,7 +255,7 @@
                 "file": "1 - Raw Notes/1 - Cloud Platforms/A - AWS/AWS Kafka.md",
                 "followCursor": false,
                 "showSearch": true,
-                "searchQuery": "po"
+                "searchQuery": ""
               },
               "icon": "lucide-list",
               "title": "Outline"
@@ -299,8 +323,10 @@
       "3d-graph-new:Global 3D Graph": false
     }
   },
-  "active": "5bfbb0f778de516f",
+  "active": "86fa1512f5652e58",
   "lastOpenFiles": [
+    "1 - Raw Notes/1 - Cloud Platforms/A - AWS/AWS Kafka Streams.md",
+    "1 - Raw Notes/1 - Cloud Platforms/A - AWS/AWS Kafka.md",
     "1 - Raw Notes/6 - Interview Notes/3 - System Design Interviews (Exponent)/Exponent Doc/1 - 5 Steps for System Design Interview.md",
     "1 - Raw Notes/6 - Interview Notes/Algorithms In System Design/Load Balancing Algorithm - Least Connection.md",
     "1 - Raw Notes/12 - US Jobs Report/weekly/2026-11-28.md",
@@ -316,7 +342,6 @@
     "1 - Raw Notes/11 - Canada Jobs Report/weekly/2026-11-18.md",
     "1 - Raw Notes/6 - Interview Notes/3 - System Design Interviews (Exponent)/2 - Scalable Systems/2 - Availability - Rate Limiting.md",
     "1 - Raw Notes/10 - AI Tech Discussions/Backend Engineering and Distributed Systems/16-traffic-management-and-resilience.md",
-    "1 - Raw Notes/1 - Cloud Platforms/A - AWS/AWS Kafka.md",
     "1 - Raw Notes/12 - US Jobs Report/weekly/2026-11-14.md",
     "1 - Raw Notes/11 - Canada Jobs Report/weekly/2026-11-14.md",
     "1 - Raw Notes/10 - AI Tech Discussions/Daily Interview Questions/2026-11-11_protobuf-grpc-compatibility/proto3-optional-progress-migration.md",
@@ -337,7 +362,6 @@
     "1 - Raw Notes/11 - Canada Jobs Report/weekly/2026-11-11.md",
     "1 - Raw Notes/12 - US Jobs Report/weekly/2026-11-11.md",
     "1 - Raw Notes/6 - Interview Notes/2 - Coding Interviews/Coding/Python Trick.md",
-    "1 - Raw Notes/12 - US Jobs Report/weekly/2026-11-07.md",
     "1 - Raw Notes/6 - Interview Notes/3 - System Design Interviews (Exponent)/0 - Low-Level System Design Interview(LLD)/assets/Example 2 - Design Connect Four Game/file-20261104021733912.png",
     "1 - Raw Notes/6 - Interview Notes/3 - System Design Interviews (Exponent)/0 - Low-Level System Design Interview(LLD)/assets/Example 2 - Design Connect Four Game",
     "1 - Raw Notes/6 - Interview Notes/3 - System Design Interviews (Exponent)/0 - Low-Level System Design Interview(LLD)/assets",
