@@ -447,7 +447,7 @@ producer = Producer({
     "security.protocol": "SASL_SSL",  # TLS-encrypted Kafka connection.
     "sasl.mechanism": "OAUTHBEARER",  # Authenticate with the signed IAM token.
     "oauth_cb": iam_token,           # Client calls this to obtain/refresh tokens.
-    "acks": "all",                   # Replication ACK, not consumer completion.
+    "acks": "all",                   # producer sends the message to the partition leader broker. and the leader writes the msg to its own local log.
     # With a key: (Murmur2(key_bytes) & 0x7fffffff) % partition_count.
     # With key=None: keyless random selection; batching can make it sticky.
     # "random" does NOT randomize records that have the same key bytes.
