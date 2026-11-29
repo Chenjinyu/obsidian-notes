@@ -109,7 +109,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1 - Raw Notes/1 - Cloud Platforms/A - AWS/AWS Kafka.md",
+                "file": "1 - Raw Notes/1 - Cloud Platforms/A - AWS/One Example of Process to DLQ.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -124,7 +124,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "AWS Kafka"
+              "title": "One Example of Process to DLQ"
             }
           }
         ],
@@ -204,7 +204,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "1 - Raw Notes/1 - Cloud Platforms/A - AWS/AWS Kafka.md",
+                "file": "1 - Raw Notes/1 - Cloud Platforms/A - AWS/One Example of Process to DLQ.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -223,7 +223,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "1 - Raw Notes/1 - Cloud Platforms/A - AWS/AWS Kafka.md",
+                "file": "1 - Raw Notes/1 - Cloud Platforms/A - AWS/One Example of Process to DLQ.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -252,7 +252,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "1 - Raw Notes/1 - Cloud Platforms/A - AWS/AWS Kafka.md",
+                "file": "1 - Raw Notes/1 - Cloud Platforms/A - AWS/One Example of Process to DLQ.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -267,7 +267,7 @@
             "state": {
               "type": "footnotes",
               "state": {
-                "file": "1 - Raw Notes/1 - Cloud Platforms/A - AWS/AWS Kafka.md"
+                "file": "1 - Raw Notes/1 - Cloud Platforms/A - AWS/One Example of Process to DLQ.md"
               },
               "icon": "lucide-file-signature",
               "title": "Footnotes"
@@ -325,8 +325,9 @@
   },
   "active": "86fa1512f5652e58",
   "lastOpenFiles": [
-    "1 - Raw Notes/1 - Cloud Platforms/A - AWS/AWS Kafka Streams.md",
     "1 - Raw Notes/1 - Cloud Platforms/A - AWS/AWS Kafka.md",
+    "1 - Raw Notes/1 - Cloud Platforms/A - AWS/One Example of Process to DLQ.md",
+    "1 - Raw Notes/1 - Cloud Platforms/A - AWS/AWS Kafka Streams.md",
     "1 - Raw Notes/6 - Interview Notes/3 - System Design Interviews (Exponent)/Exponent Doc/1 - 5 Steps for System Design Interview.md",
     "1 - Raw Notes/6 - Interview Notes/Algorithms In System Design/Load Balancing Algorithm - Least Connection.md",
     "1 - Raw Notes/12 - US Jobs Report/weekly/2026-11-28.md",
@@ -361,7 +362,6 @@
     "1 - Raw Notes/10 - AI Tech Discussions/Backend Engineering and Distributed Systems/assets/12-protocol-buffers",
     "1 - Raw Notes/11 - Canada Jobs Report/weekly/2026-11-11.md",
     "1 - Raw Notes/12 - US Jobs Report/weekly/2026-11-11.md",
-    "1 - Raw Notes/6 - Interview Notes/2 - Coding Interviews/Coding/Python Trick.md",
     "1 - Raw Notes/6 - Interview Notes/3 - System Design Interviews (Exponent)/0 - Low-Level System Design Interview(LLD)/assets/Example 2 - Design Connect Four Game/file-20261104021733912.png",
     "1 - Raw Notes/6 - Interview Notes/3 - System Design Interviews (Exponent)/0 - Low-Level System Design Interview(LLD)/assets/Example 2 - Design Connect Four Game",
     "1 - Raw Notes/6 - Interview Notes/3 - System Design Interviews (Exponent)/0 - Low-Level System Design Interview(LLD)/assets",
